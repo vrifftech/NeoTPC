@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/vrifftech/NeoTPC/actions/workflows/ci.yml/badge.svg)](https://github.com/vrifftech/NeoTPC/actions/workflows/ci.yml)
 
-NeoTPC is a cross-platform texture viewer, editor, and converter for BioWare/Odyssey texture assets. It is aimed primarily at KotOR modding and includes both a wxWidgets desktop application and a command-line tool.
+NeoTPC is a cross-platform texture viewer, editor, and converter for BioWare/Odyssey texture assets. It is aimed primarily at KotOR modding.
 
 Support is offered in the OpenKotOR Discord.
 
